@@ -11,6 +11,10 @@
   <img alt="Orchestration" src="https://img.shields.io/badge/runtime-AWS%20%C2%B7%20EKS%20%C2%B7%20CloudNativePG-ff9900?logo=amazonaws&logoColor=white">
 </p>
 
+<p align="center">
+  <img src="docs/images/loonaris-architecture.png" alt="Loonaris architecture: control plane on ECS Fargate, one CloudNativePG cluster per customer on EKS, Go gateway on the connection path" width="100%">
+</p>
+
 This repository is the **control plane and dashboard** for the Loonaris platform.
 The data-path proxy that fronts every tenant database lives in its own
 repository: **[`db-gateway`](https://github.com/Loonaris-DBaaS/db-gateway)** (Go).
